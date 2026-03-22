@@ -1,0 +1,43 @@
+campaign_id = "campaign-signal-processing-smoke-01"
+task_id = "signal-processing"
+task_root = "experiments/signal-processing"
+campaign_archive_dir = ".evox-archives/signal-processing/campaigns/campaign-signal-processing-smoke-01"
+status = "stopped"
+active_run_id = "run-smoke-02"
+next_run_id = ""
+success_threshold = 1.001000
+metric_direction = "maximize"
+campaign_run_budget = 2
+plateau_window_runs = 2
+plateau_gain_threshold = 0.000100
+campaign_best_primary_metric = 0.993946
+campaign_best_run_id = "run-smoke-01"
+campaign_best_candidate_id = "attempt-002"
+campaign_best_commit = "cf1bffc"
+campaign_best_archive_dir = ".evox-archives/signal-processing/runs/run-smoke-01"
+latest_completed_run_id = "run-smoke-02"
+latest_completed_run_gain = 0.000000
+consecutive_plateau_runs = 1
+next_run_seed_source = "previous_run_winner"
+
+[[strategy_memory]]
+strategy_label = "smoke_probe_01"
+times_started = 1
+windows_observed = 1
+meaningful_wins = 1
+total_gain = 0.000143
+last_run_gain = 0.000143
+last_outcome = "breakthrough"
+recent_failure_modes = []
+reuse_bias = "increase"
+
+[[strategy_memory]]
+strategy_label = "smoke_probe_02"
+times_started = 1
+windows_observed = 1
+meaningful_wins = 0
+total_gain = 0.000000
+last_run_gain = 0.000000
+last_outcome = "stagnated"
+recent_failure_modes = ["budget_exhausted"]
+reuse_bias = "decrease"
